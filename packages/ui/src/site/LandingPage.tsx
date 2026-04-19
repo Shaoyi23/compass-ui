@@ -183,7 +183,7 @@ export const LandingPage = () => {
                 <Button size="lg" onClick={() => setOpen(true)}>
                   查看 Modal 预览
                 </Button>
-                <Button variant="ghost" size="lg" component="a" href="#button">
+                <Button variant="ghost" size="lg" component="a" href="#/components">
                   浏览组件能力
                 </Button>
               </Stack>
@@ -362,4 +362,3 @@ export const LandingPage = () => {
     </Page>
   );
 };
-
