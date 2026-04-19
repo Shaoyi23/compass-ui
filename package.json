@@ -1,0 +1,13 @@
+{
+  "name": "compass-ui-workspace",
+  "private": true,
+  "packageManager": "pnpm@10.10.0",
+  "scripts": {
+    "build": "pnpm --filter @compass/ui build",
+    "dev": "pnpm --filter @compass/ui dev",
+    "lint": "pnpm --filter @compass/ui lint",
+    "test": "pnpm --filter @compass/ui test",
+    "storybook": "pnpm --filter @compass/ui storybook",
+    "build-storybook": "pnpm --filter @compass/ui build-storybook"
+  }
+}
